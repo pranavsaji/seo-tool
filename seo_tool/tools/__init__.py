@@ -28,6 +28,9 @@ from seo_tool.tools.keywords.intent_classifier import IntentClassifierTool
 from seo_tool.tools.keywords.keyword_clustering import KeywordClusteringTool
 from seo_tool.tools.keywords.keyword_research import KeywordResearchTool
 from seo_tool.tools.keywords.track_rankings import TrackRankingsTool
+from seo_tool.tools.monitoring.alert_dispatcher import AlertDispatcherTool
+from seo_tool.tools.monitoring.monitor_rankings import MonitorRankingsTool
+from seo_tool.tools.monitoring.monitor_site_health import MonitorSiteHealthTool
 
 TOOL_REGISTRY: dict[str, type] = {
     # Phase 1 & 2 — crawl + technical audit
@@ -59,6 +62,10 @@ TOOL_REGISTRY: dict[str, type] = {
     BacklinkAnalysisTool.name: BacklinkAnalysisTool,
     BacklinkBuilderTool.name: BacklinkBuilderTool,
     BacklinkOutreachTool.name: BacklinkOutreachTool,
+    # Phase 7 — proactive monitoring & alerts
+    MonitorRankingsTool.name: MonitorRankingsTool,
+    MonitorSiteHealthTool.name: MonitorSiteHealthTool,
+    AlertDispatcherTool.name: AlertDispatcherTool,
 }
 
 __all__ = [
@@ -92,4 +99,8 @@ __all__ = [
     "BacklinkAnalysisTool",
     "BacklinkBuilderTool",
     "BacklinkOutreachTool",
+    # Phase 7
+    "MonitorRankingsTool",
+    "MonitorSiteHealthTool",
+    "AlertDispatcherTool",
 ]
