@@ -9,6 +9,10 @@ from seo_tool.tools.core.check_page_speed import CheckPageSpeedTool
 from seo_tool.tools.core.check_technical import CheckTechnicalTool
 from seo_tool.tools.core.crawl_site import CrawlSiteTool
 from seo_tool.tools.core.site_audit import SiteAuditTool
+from seo_tool.tools.keywords.intent_classifier import IntentClassifierTool
+from seo_tool.tools.keywords.keyword_clustering import KeywordClusteringTool
+from seo_tool.tools.keywords.keyword_research import KeywordResearchTool
+from seo_tool.tools.keywords.track_rankings import TrackRankingsTool
 
 TOOL_REGISTRY: dict[str, type] = {
     # Phase 1 & 2 — crawl + technical audit
@@ -17,6 +21,11 @@ TOOL_REGISTRY: dict[str, type] = {
     CheckTechnicalTool.name: CheckTechnicalTool,
     CheckPageSpeedTool.name: CheckPageSpeedTool,
     SiteAuditTool.name: SiteAuditTool,
+    # Phase 3 — keyword intelligence & rank tracking
+    KeywordResearchTool.name: KeywordResearchTool,
+    IntentClassifierTool.name: IntentClassifierTool,
+    KeywordClusteringTool.name: KeywordClusteringTool,
+    TrackRankingsTool.name: TrackRankingsTool,
 }
 
 __all__ = [
@@ -27,4 +36,9 @@ __all__ = [
     "CheckTechnicalTool",
     "CheckPageSpeedTool",
     "SiteAuditTool",
+    # Phase 3
+    "KeywordResearchTool",
+    "IntentClassifierTool",
+    "KeywordClusteringTool",
+    "TrackRankingsTool",
 ]
