@@ -4,6 +4,12 @@ Every tool registered here becomes available to Claude via the tool-use API.
 To add a new tool: import it and add it to TOOL_REGISTRY.
 """
 
+from seo_tool.tools.content.content_brief_generator import ContentBriefGeneratorTool
+from seo_tool.tools.content.content_scorer import ContentScorerTool
+from seo_tool.tools.content.entity_extractor import EntityExtractorTool
+from seo_tool.tools.content.meta_optimizer import MetaOptimizerTool
+from seo_tool.tools.content.schema_generator import SchemaGeneratorTool
+from seo_tool.tools.content.topical_authority_mapper import TopicalAuthorityMapperTool
 from seo_tool.tools.core.audit_onpage import AuditOnPageTool
 from seo_tool.tools.core.check_page_speed import CheckPageSpeedTool
 from seo_tool.tools.core.check_technical import CheckTechnicalTool
@@ -26,6 +32,13 @@ TOOL_REGISTRY: dict[str, type] = {
     IntentClassifierTool.name: IntentClassifierTool,
     KeywordClusteringTool.name: KeywordClusteringTool,
     TrackRankingsTool.name: TrackRankingsTool,
+    # Phase 4 — content intelligence
+    ContentBriefGeneratorTool.name: ContentBriefGeneratorTool,
+    ContentScorerTool.name: ContentScorerTool,
+    EntityExtractorTool.name: EntityExtractorTool,
+    SchemaGeneratorTool.name: SchemaGeneratorTool,
+    MetaOptimizerTool.name: MetaOptimizerTool,
+    TopicalAuthorityMapperTool.name: TopicalAuthorityMapperTool,
 }
 
 __all__ = [
@@ -41,4 +54,11 @@ __all__ = [
     "IntentClassifierTool",
     "KeywordClusteringTool",
     "TrackRankingsTool",
+    # Phase 4
+    "ContentBriefGeneratorTool",
+    "ContentScorerTool",
+    "EntityExtractorTool",
+    "SchemaGeneratorTool",
+    "MetaOptimizerTool",
+    "TopicalAuthorityMapperTool",
 ]
