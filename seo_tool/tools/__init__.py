@@ -15,6 +15,9 @@ from seo_tool.tools.core.check_page_speed import CheckPageSpeedTool
 from seo_tool.tools.core.check_technical import CheckTechnicalTool
 from seo_tool.tools.core.crawl_site import CrawlSiteTool
 from seo_tool.tools.core.site_audit import SiteAuditTool
+from seo_tool.tools.geo_aeo.ai_visibility_tracker import AIVisibilityTrackerTool
+from seo_tool.tools.geo_aeo.answer_engine_optimizer import AnswerEngineOptimizerTool
+from seo_tool.tools.geo_aeo.geo_content_scorer import GEOContentScorerTool
 from seo_tool.tools.keywords.intent_classifier import IntentClassifierTool
 from seo_tool.tools.keywords.keyword_clustering import KeywordClusteringTool
 from seo_tool.tools.keywords.keyword_research import KeywordResearchTool
@@ -39,6 +42,10 @@ TOOL_REGISTRY: dict[str, type] = {
     SchemaGeneratorTool.name: SchemaGeneratorTool,
     MetaOptimizerTool.name: MetaOptimizerTool,
     TopicalAuthorityMapperTool.name: TopicalAuthorityMapperTool,
+    # Phase 5 — GEO/AEO optimization
+    AIVisibilityTrackerTool.name: AIVisibilityTrackerTool,
+    GEOContentScorerTool.name: GEOContentScorerTool,
+    AnswerEngineOptimizerTool.name: AnswerEngineOptimizerTool,
 }
 
 __all__ = [
@@ -61,4 +68,8 @@ __all__ = [
     "SchemaGeneratorTool",
     "MetaOptimizerTool",
     "TopicalAuthorityMapperTool",
+    # Phase 5
+    "AIVisibilityTrackerTool",
+    "GEOContentScorerTool",
+    "AnswerEngineOptimizerTool",
 ]
