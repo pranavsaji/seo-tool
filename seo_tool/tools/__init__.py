@@ -31,6 +31,8 @@ from seo_tool.tools.keywords.track_rankings import TrackRankingsTool
 from seo_tool.tools.monitoring.alert_dispatcher import AlertDispatcherTool
 from seo_tool.tools.monitoring.monitor_rankings import MonitorRankingsTool
 from seo_tool.tools.monitoring.monitor_site_health import MonitorSiteHealthTool
+from seo_tool.tools.reporting.report_generator import ReportGeneratorTool
+from seo_tool.tools.reporting.sheets_publisher import SheetsPublisherTool
 
 TOOL_REGISTRY: dict[str, type] = {
     # Phase 1 & 2 — crawl + technical audit
@@ -66,6 +68,9 @@ TOOL_REGISTRY: dict[str, type] = {
     MonitorRankingsTool.name: MonitorRankingsTool,
     MonitorSiteHealthTool.name: MonitorSiteHealthTool,
     AlertDispatcherTool.name: AlertDispatcherTool,
+    # Phase 8 — automated reporting
+    ReportGeneratorTool.name: ReportGeneratorTool,
+    SheetsPublisherTool.name: SheetsPublisherTool,
 }
 
 __all__ = [
@@ -103,4 +108,7 @@ __all__ = [
     "MonitorRankingsTool",
     "MonitorSiteHealthTool",
     "AlertDispatcherTool",
+    # Phase 8
+    "ReportGeneratorTool",
+    "SheetsPublisherTool",
 ]
