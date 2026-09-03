@@ -4,6 +4,12 @@ Every tool registered here becomes available to Claude via the tool-use API.
 To add a new tool: import it and add it to TOOL_REGISTRY.
 """
 
+from seo_tool.tools.competitors.backlink_analysis import BacklinkAnalysisTool
+from seo_tool.tools.competitors.backlink_builder import BacklinkBuilderTool
+from seo_tool.tools.competitors.backlink_outreach import BacklinkOutreachTool
+from seo_tool.tools.competitors.competitor_analysis import CompetitorAnalysisTool
+from seo_tool.tools.competitors.competitor_discovery import CompetitorDiscoveryTool
+from seo_tool.tools.competitors.content_gap import ContentGapTool
 from seo_tool.tools.content.content_brief_generator import ContentBriefGeneratorTool
 from seo_tool.tools.content.content_scorer import ContentScorerTool
 from seo_tool.tools.content.entity_extractor import EntityExtractorTool
@@ -46,6 +52,13 @@ TOOL_REGISTRY: dict[str, type] = {
     AIVisibilityTrackerTool.name: AIVisibilityTrackerTool,
     GEOContentScorerTool.name: GEOContentScorerTool,
     AnswerEngineOptimizerTool.name: AnswerEngineOptimizerTool,
+    # Phase 6 — competitor intelligence
+    CompetitorDiscoveryTool.name: CompetitorDiscoveryTool,
+    CompetitorAnalysisTool.name: CompetitorAnalysisTool,
+    ContentGapTool.name: ContentGapTool,
+    BacklinkAnalysisTool.name: BacklinkAnalysisTool,
+    BacklinkBuilderTool.name: BacklinkBuilderTool,
+    BacklinkOutreachTool.name: BacklinkOutreachTool,
 }
 
 __all__ = [
@@ -72,4 +85,11 @@ __all__ = [
     "AIVisibilityTrackerTool",
     "GEOContentScorerTool",
     "AnswerEngineOptimizerTool",
+    # Phase 6
+    "CompetitorDiscoveryTool",
+    "CompetitorAnalysisTool",
+    "ContentGapTool",
+    "BacklinkAnalysisTool",
+    "BacklinkBuilderTool",
+    "BacklinkOutreachTool",
 ]
